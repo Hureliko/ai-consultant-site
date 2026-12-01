@@ -76,12 +76,12 @@
 
   /* about */
   .about{background:var(--bg2)}
-  .about-inner{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+  .about-inner{display:grid;grid-template-columns:280px 1fr;gap:56px;align-items:center}
   .photo{aspect-ratio:4/5;border-radius:24px;border:1px solid var(--line);background:
      linear-gradient(160deg,rgba(124,92,255,.35),rgba(34,211,238,.15)),var(--card);display:grid;place-items:center;color:var(--muted);font-size:.95rem;text-align:center;padding:20px;position:relative;overflow:hidden}
   .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%}
   .photo img + span{display:none}
-  .about p{color:var(--muted);margin-bottom:16px}
+  #about p{color:var(--muted);margin-bottom:16px}
   .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
   .tags span{border:1px solid var(--line);padding:6px 12px;border-radius:999px;font-size:.85rem;color:var(--text)}
 
@@ -117,7 +117,7 @@
     .g3,.g4{grid-template-columns:1fr 1fr}
     .about-inner,.contact-box{grid-template-columns:1fr}
     .contact-box{padding:32px 22px}
-    .photo{max-width:360px}
+    .photo{max-width:240px}
   }
   @media (max-width:680px){
     .links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:var(--bg);padding:24px;border-bottom:1px solid var(--line)}
@@ -222,6 +222,7 @@
         <span class="eyebrow">About me</span>
         <h2>Hi, I'm Harel 👋</h2>
         <p>I'm an AI consultant who helps businesses turn the promise of AI into practical tools that save time, cut costs and drive growth.</p>
+        <p>I managed teams in high-tech for more than a decade, so I know what it takes for new technology to actually become part of people's everyday work.</p>
         <p>I've built real AI products — from chat assistants and analytics platforms to automation pipelines — so I know what works in practice, not just in theory. My focus is simple: solutions that pay for themselves, explained in plain language.</p>
         <div class="tags"><span>Claude &amp; ChatGPT</span><span>AI Agents</span><span>Automation</span><span>Chatbots</span><span>Data &amp; Analytics</span><span>Training</span></div>
       </div>
